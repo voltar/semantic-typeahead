@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "f3c8a1b2-9d4e-4f6a-8c1d-2e5b7a9c0d1e",
+  "developer": {
+    "name": "Semantic Type-Ahead Demo",
+    "websiteUrl": "https://semantic-typeahead.contoso.com",
+    "privacyUrl": "https://semantic-typeahead.contoso.com/privacy.html",
+    "termsOfUseUrl": "https://semantic-typeahead.contoso.com/terms.html"
+  },
+  "name": {
+    "short": "Semantic Typeahead",
+    "full": "Semantic Type-Ahead NL2SQL Demo"
+  },
+  "description": {
+    "short": "Hybrid type-ahead for NL2SQL questions (Fluent UI mock).",
+    "full": "Demo Teams tab that suggests catalog NL2SQL questions using a hybrid lexical mock (production would call the Python semantic engine). Free-text questions are never silently replaced by similar catalog hits."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#5B5FC7",
+  "staticTabs": [
+    {
+      "entityId": "semanticTypeaheadTab",
+      "name": "Type-Ahead",
+      "contentUrl": "https://semantic-typeahead.contoso.com/",
+      "websiteUrl": "https://semantic-typeahead.contoso.com/",
+      "scopes": ["personal", "team", "groupchat"]
+    }
+  ],
+  "validDomains": ["semantic-typeahead.contoso.com"]
+}

@@ -1,0 +1,11 @@
+[project]
+name = "semantic-typeahead"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit",
+    "streamlit-searchbox",
+    "sentence-transformers",
+    "rapidfuzz",
+    "numpy",
+]

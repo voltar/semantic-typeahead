@@ -1,0 +1,33 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# App caches / local state
+.cache/
+*.npz
+*.npz.tmp
+*.writing.npz
+
+# Node / Teams mock
+teams/node_modules/
+teams/dist/
+teams/appPackage/SemanticTypeahead.zip
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local backups / secrets
+*.bak
+.env
+.env.*
+*.pem

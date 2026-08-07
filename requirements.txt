@@ -1,0 +1,5 @@
+streamlit
+streamlit-searchbox
+sentence-transformers
+rapidfuzz
+numpy

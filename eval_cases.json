@@ -1,0 +1,130 @@
+[
+  {
+    "id": "prefix-firewall",
+    "query": "Gib mir alle Firewalls",
+    "kind": "prefix",
+    "gold_any": [
+      "Gib mir alle Firewalls am Standort St. Gallen.",
+      "Gib mir alle Firewalls von Hersteller Aruba.",
+      "Gib mir alle Firewalls von Hersteller Cisco."
+    ]
+  },
+  {
+    "id": "prefix-host-vm",
+    "query": "Auf welchem Host",
+    "kind": "prefix",
+    "gold_any": [
+      "Auf welchem Host laufen die meisten virtuellen Maschinen?"
+    ]
+  },
+  {
+    "id": "typo-datenbank-standort",
+    "query": "Datenbaken am Standort Düben",
+    "kind": "typo",
+    "gold_contains": ["Datenbank", "Dübendorf"]
+  },
+  {
+    "id": "typo-schwachstelle",
+    "query": "Schwachstelen in der Umgebung Entwicklung",
+    "kind": "typo",
+    "gold_contains": ["Schwachstellen", "Entwicklung"]
+  },
+  {
+    "id": "paraphrase-backups",
+    "query": "welche backups gibt es",
+    "kind": "paraphrase",
+    "gold_contains": ["Backup"]
+  },
+  {
+    "id": "paraphrase-overview-switches",
+    "query": "Übersicht aller Switches",
+    "kind": "paraphrase",
+    "gold_contains": ["Switch"]
+  },
+  {
+    "id": "entity-duebendorf-backups",
+    "query": "Backups Dübendorf",
+    "kind": "entity",
+    "gold_contains": ["Backup", "Dübendorf"]
+  },
+  {
+    "id": "entity-aruba-app",
+    "query": "Anwendungen von Aruba",
+    "kind": "entity",
+    "gold_contains": ["Anwendung", "Aruba"]
+  },
+  {
+    "id": "entity-dmz-apps",
+    "query": "Anwendungen in der DMZ",
+    "kind": "entity",
+    "gold_contains": ["Anwendung", "DMZ"]
+  },
+  {
+    "id": "entity-drucker-hp",
+    "query": "Drucker HP",
+    "kind": "entity",
+    "gold_contains": ["Drucker", "HP"]
+  },
+  {
+    "id": "entity-mobil-hr",
+    "query": "Mobilgeräte HR",
+    "kind": "entity",
+    "gold_contains": ["Mobilgeräte", "HR"]
+  },
+  {
+    "id": "entity-dienste-offline",
+    "query": "Dienste offline",
+    "kind": "entity",
+    "gold_contains": ["Dienste", "offline"]
+  },
+  {
+    "id": "entity-thun-backups",
+    "query": "Backups Thun",
+    "kind": "entity",
+    "gold_contains": ["Backup", "Thun"]
+  },
+  {
+    "id": "entity-ubuntu-patches",
+    "query": "Patches Ubuntu 24",
+    "kind": "entity",
+    "gold_contains": ["Patch", "Ubuntu"]
+  },
+  {
+    "id": "entity-incident-it",
+    "query": "Incidents Abteilung IT",
+    "kind": "entity",
+    "gold_contains": ["Incident", "IT"]
+  },
+  {
+    "id": "entity-produktion-apps",
+    "query": "Anwendungen Umgebung Produktion",
+    "kind": "entity",
+    "gold_contains": ["Anwendung", "Produktion"]
+  },
+  {
+    "id": "partial-firew",
+    "query": "Firew",
+    "kind": "prefix",
+    "gold_contains": ["Firewall"]
+  },
+  {
+    "id": "typo-lizenz-lenovo",
+    "query": "Lizenen von Lenovo",
+    "kind": "typo",
+    "gold_contains": ["Lizenz", "Lenovo"]
+  },
+  {
+    "id": "paraphrase-most-vms",
+    "query": "welcher host hat die meisten VMs",
+    "kind": "paraphrase",
+    "gold_any": [
+      "Auf welchem Host laufen die meisten virtuellen Maschinen?"
+    ]
+  },
+  {
+    "id": "paraphrase-list-all-licenses",
+    "query": "zeig alle lizenzen",
+    "kind": "paraphrase",
+    "gold_contains": ["Lizenz"]
+  }
+]
